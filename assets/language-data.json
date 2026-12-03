@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T22:46:03.184Z",
+  "generatedAt": "2026-12-03T03:55:56.305Z",
   "username": "LucioZampella",
   "scope": "Private and public repositories accessible to the token; forks and archived repositories are excluded. Repository names and source code are intentionally omitted.",
   "repositoriesAnalyzed": 40,
@@ -33,7 +33,7 @@
   },
   "totals": {
     "Dart": 1797059,
-    "Kotlin": 971492,
+    "Kotlin": 971627,
     "TypeScript": 857377,
     "JavaScript": 616553,
     "Java": 572793,
