@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-07T15:35:26.567Z",
+  "generatedAt": "2026-12-08T15:37:04.119Z",
   "username": "LucioZampella",
   "scope": "Private and public repositories accessible to the token; forks and archived repositories are excluded. Repository names and source code are intentionally omitted.",
-  "repositoriesAnalyzed": 40,
+  "repositoriesAnalyzed": 39,
   "publicRepositoriesAnalyzed": 23,
   "excludedLanguages": [
     "Jupyter Notebook",
@@ -40,7 +40,6 @@
     "Python": 116769,
     "EJS": 81236,
     "C++": 54923,
-    "Go": 35780,
     "Swift": 4771,
     "C": 3013,
     "PLpgSQL": 1635,
@@ -52,9 +51,9 @@
     "Jupyter Notebook": 19482094,
     "GDScript": 746397,
     "HTML": 614133,
-    "Shell": 42096,
     "CMake": 40143,
     "CSS": 19278,
+    "Shell": 19060,
     "Dockerfile": 6280
   }
 }
